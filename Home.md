@@ -1,1 +1,8 @@
-Welcome to the blacktempl.github.io wiki!
+блок для кода
+
+<pre>
+<code class="language-less">
+
+</code>
+</pre>
+
