@@ -2,7 +2,7 @@
 
 <pre>
 <code class="language-less">
-
+Текст тут
 </code>
 </pre>
 
